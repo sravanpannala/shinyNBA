@@ -195,7 +195,7 @@ def server(input, output, session):
         return f"{txt}"
 
     
-    @render.text
+    @reactive.Calc
     def similar_pID():
         text_df = filtered_df()
         pID = str(text_df.iloc[0,0])
